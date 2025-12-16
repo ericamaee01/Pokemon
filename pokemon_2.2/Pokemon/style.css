@@ -1,0 +1,130 @@
+body {
+  font-family: Arial, sans-serif;
+  min-height: 170vh;
+  background-color: rgb(76, 212, 231); 
+  margin: 0;
+  padding: 0;
+}
+
+/* Pokémon grid */
+.content-box {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Always 4 columns */
+  gap: 28px;
+  padding: 15px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 20px auto;
+  justify-items: center; /* centers all cards in grid cells */
+}
+
+/* Pokémon card */
+.pokemon-card {
+  background-color: rgb(214, 235, 251);
+  border-radius: 18px;
+  width: 220px;        
+  height: 280px;        
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 30px 25px;
+  background-image: url('images/card bg.PNG');
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 3px 11px rgb(14, 23, 53);
+  transition: transform 0.3s ease;
+}
+
+
+/* Header box */
+.header-box {
+  width: 100%;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.header-box h1 {
+  font-size: 32px;
+  padding: 10px 0px 5px;
+  font-weight: bold;
+  color: #040811; /* dark blue */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+
+.pokemon-card:hover {
+  transform: scale(1.07);
+}
+
+/* Pokémon image */
+.pokemon-card img {
+  padding-top:10px;
+  width: 170px;         
+  height: 200px;
+  object-fit: contain;   
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.pokemon-card img:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 10px rgb(88, 192, 240));
+  cursor: pointer;
+}
+.pokemon-card h6 {
+  font-size: 13px;
+  margin: 10px 0;
+  padding-top: 20px ;
+  color: #444;
+}
+
+.pokemon-card h2 {
+  margin: 3px 10px;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 0px 5px 0px 5px;
+  text-decoration: underline;
+  color: #222;
+  text-align: center;
+}
+.types-box {
+  margin-top: 6px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Pokémon type tags */
+.types-box h5 {
+ display: inline-block;
+  padding: 5px 19px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: #fff;
+  text-transform: capitalize;
+  margin: 4px;
+}
+
+
+
+/* Type colors */
+.type-normal { background-color: #a8a77a; }
+.type-fire { background-color: #ee8130; }
+.type-water { background-color: #6390f0; }
+.type-electric { background-color: #f7d02c; }
+.type-grass { background-color: #7ac74c; }
+.type-ice { background-color: #96d9d6; }
+.type-fighting { background-color: #c22e28; }
+.type-poison { background-color: #a33ea1; }
+.type-ground { background-color: #e2bf65; }
+.type-flying { background-color: #a98ff3; }
+.type-psychic { background-color: #f95587; }
+.type-bug { background-color: #a6b91a; }
+.type-rock { background-color: #b6a136; }
+.type-ghost { background-color: #735797; }
+.type-dragon { background-color: #6f35fc; }
+.type-dark { background-color: #705746; }
+.type-steel { background-color: #b7b7ce; }
+.type-fairy { background-color: #d685ad; }
